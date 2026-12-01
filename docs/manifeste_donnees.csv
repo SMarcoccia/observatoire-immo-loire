@@ -1,0 +1,5 @@
+annee,url,date_telechargement,last_modified,taille,sha256
+2022,https://files.data.gouv.fr/geo-dvf/latest/csv/2022/departements/42.csv.gz,2026-12-01T15:24:00Z,"Mon, 18 May 2026 12:19:13 GMT",1457837,7e07db846582f3e9df31e6733c0f89bcdf476ae77c9e2a5e2e827ee5ffffa852
+2023,https://files.data.gouv.fr/geo-dvf/latest/csv/2023/departements/42.csv.gz,2026-12-01T15:24:01Z,"Mon, 18 May 2026 12:38:15 GMT",1224361,7e2830d593099f15d1408968d370f424ab39ce54340d47fc007eeec0d769d05f
+2024,https://files.data.gouv.fr/geo-dvf/latest/csv/2024/departements/42.csv.gz,2026-12-01T15:24:01Z,"Mon, 18 May 2026 12:56:24 GMT",1134253,df753d36e011971dd57c7a8900529eac8fcf865b7be50547997726c9e10ac78c
+2025,https://files.data.gouv.fr/geo-dvf/latest/csv/2025/departements/42.csv.gz,2026-12-01T15:24:02Z,"Mon, 18 May 2026 13:14:13 GMT",1226685,3c7d5c78f97bf81fada615c0fd01e3ace5e03b73e52214ce4be0762c189c0f61
